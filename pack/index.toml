@@ -5468,7 +5468,7 @@ metafile = true
 
 [[files]]
 file = "mods/hexconsent-1.0.0.jar"
-hash = "90088c4bdc29e2da56958646c1de2694bc98b434604ed5f0cf0df4017f50eadb"
+hash = "f59777ae5066ad232bbd32a11e6e100f94b6eb6d01a008f834e21486e27ab3a2"
 
 [[files]]
 file = "mods/hexdebug.pw.toml"
